@@ -21,7 +21,8 @@ extern "C" int standardize_features(
     if (
         rows <= 0 ||
         cols <= 0 ||
-        epsilon <= 0.0F
+        epsilon <= 0.0F ||
+        !std::isfinite(epsilon)
     ) {
         return 2;
     }
